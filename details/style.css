@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #ccc;
+}
+
+nav {
+    /* width: 100%; */
+    background-color: black;
+    /* padding: 10px; */
+    display: flex;
+    justify-content: space-around; 
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 9999;
+}
+
+.link {
+    color: white;
+    margin: 20px;
+    text-decoration: none;
+}
+
+.div-img {
+    text-align: center;
+}
+
+.img-1 {
+    width: 90%;
+    height: 200px;
+    border:1px solid #ccc;
+    border-radius: 20px;
+    background-size: contain;
+    object-fit: cover;
+    margin: 80px 0 30px 0;
+}
+
+.det {
+    margin-bottom: 30px;
+}
+
+.div-1 {
+    border-radius: 20px;
+    background-color: black;
+    width: 200px;
+    text-align: center;
+    color: white;
+    padding: 10px;    
+}
+
+.one {
+    position: relative;
+    left: 3%;
+}
+
+.two {
+    position: relative;
+    left: 25%;
+    top: 50px;
+}
+
+.three {
+    position: relative;
+    left: 50%;
+    top: 100px;
+}
+
+.for {
+    position: relative;
+    left: 75%;
+    top: 100px;
+}
+
+p {
+    margin: 10px;
+}
+
+.img-div {
+    width: 180px;
+    height: 130px;
+    border-radius: 20px;
+}
+
+button {
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: rgba(29, 30, 31, 0.938);
+    color: #ccc;
+    border: 1px solid #ccc;
+    padding: 10px 0px;
+    margin-top: 90px;
+    text-align: center;
+    position: relative;
+    top: 50px;
+}
